@@ -2584,7 +2584,7 @@ mod tests {
             assert!(!st.copy_live(small + PAGE - 2, &mut out));
             assert!(!st.copy_live(st.base - 1, &mut out));
             assert!(!st.copy_live(usize::MAX - 1, &mut out));
-            st.unslot(t, small, 1, "test");
+            st.unslot(t, small, 1, "test", None, true);
             assert!(!st.copy_live(small + SLOT - 2, &mut out));
             assert!(st.copy_live(small + SLOT, &mut out));
         });
